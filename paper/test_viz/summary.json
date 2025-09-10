@@ -1,0 +1,11 @@
+{
+  "ok": true,
+  "processed": 928,
+  "precision": 0.8555467973542616,
+  "recall": 0.8609760303500603,
+  "f1": 0.8582528277237254,
+  "avg_latency_ms": 52.3860098058886,
+  "out_dir": "runs\\test_viz",
+  "baseline_model": "C:\\Users\\SKY\\Desktop\\目标检测\\suanfa\\yolov8s.pt",
+  "recall_improvement": 0.8591826176927057
+}
